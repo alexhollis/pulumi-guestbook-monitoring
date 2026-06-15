@@ -13,5 +13,9 @@
   "devDependencies": {
     "typescript": "^5.0.0",
     "@types/node": "^20.0.0"
+  },
+  "allowScripts": {
+    "@pulumi/kubernetes@4.32.0": true,
+    "protobufjs@7.6.4": true
   }
 }
