@@ -1,0 +1,5 @@
+config:
+  kubernetes-ts-guestbook-monitoring:namespace: guestbook
+  kubernetes-ts-guestbook-monitoring:grafanaServiceType: LoadBalancer
+  # grafanaPassword is set via: pulumi config set --secret grafanaPassword <value>
+  # It is stored encrypted and NOT committed to source control.

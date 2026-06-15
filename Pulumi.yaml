@@ -1,0 +1,3 @@
+name: kubernetes-ts-guestbook-monitoring
+runtime: nodejs
+description: Kubernetes Guestbook application with Prometheus and Grafana monitoring
